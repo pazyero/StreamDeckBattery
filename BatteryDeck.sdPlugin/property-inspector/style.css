@@ -1,0 +1,93 @@
+/* プロパティインスペクター全体の基本色と余白。 */
+body {
+  margin: 0;
+  padding: 12px;
+  color: #d8dee9;
+  background: #2d2d2d;
+  font: 13px "Segoe UI", sans-serif;
+}
+
+section {
+  margin-bottom: 18px;
+}
+
+label, h3 {
+  display: block;
+  margin: 0 0 7px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 13px;
+}
+
+/* 入力欄の共通レイアウトと配色。 */
+select, textarea, input[type="text"] {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 7px;
+  color: inherit;
+  background: #1f1f1f;
+  border: 1px solid #555;
+  border-radius: 3px;
+}
+
+textarea {
+  resize: vertical;
+  font: inherit;
+}
+
+p {
+  margin: 5px 0 8px;
+  color: #aaa;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* 5段階のアイコン設定を横並びで表示する。 */
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+
+/* 各残量帯のラベル・プレビュー・選択ボタンをまとめる。 */
+.icon-option {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 3px;
+  border: 1px solid #494949;
+  border-radius: 4px;
+  background: #252525;
+}
+
+.icon-option span {
+  white-space: nowrap;
+  font-size: 11px;
+}
+
+.file-picker {
+  position: relative;
+  width: 100%;
+}
+
+.icon-option img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.file-picker button {
+  width: 100%;
+  padding: 5px 1px;
+  color: inherit;
+  background: #444;
+  border: 1px solid #666;
+  border-radius: 3px;
+  font-size: 10px;
+}
+
+

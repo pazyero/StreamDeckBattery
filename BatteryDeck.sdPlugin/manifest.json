@@ -1,0 +1,40 @@
+{
+  "Actions": [
+    {
+      "Name": "Battery",
+      "UUID": "com.teccu.batterydeck.inzone-battery",
+      "Icon": "Images\\actionIcon",
+      "Tooltip": "Displays battery level for a selected device",
+      "PropertyInspectorPath": "property-inspector\\index.html",
+      "Controllers": ["Keypad"],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "Images\\icon",
+          "ShowTitle": true,
+          "TitleAlignment": "bottom",
+          "FontSize": "16"
+        }
+      ],
+      "SupportedInMultiActions": true
+    }
+  ],
+  "SDKVersion": 2,
+  "Author": "Shay",
+  "CodePathWin": "bin\\BatteryDeck.exe",
+  "Description": "Displays the selected device's battery level and runs a command when pressed.",
+  "Name": "Battery",
+  "Icon": "Images\\icon",
+  "Category": "Battery",
+  "CategoryIcon": "Images\\icon",
+  "Version": "1.0.0",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "6.4"
+  }
+}

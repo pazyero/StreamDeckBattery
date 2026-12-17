@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Battery Deck</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 対象機器を選択し、INZONE Budsでは表示する部位も指定する。 -->
+  <section>
+    <label for="device">デバイス</label>
+    <select id="device">
+      <option value="razer">Razer Naga V2 Pro</option>
+      <option value="inzone">INZONE Buds</option>
+    </select>
+  </section>
+
+  <section id="part-section">
+    <label for="part">表示する残量</label>
+    <select id="part">
+      <option value="left">左イヤホン</option>
+      <option value="right">右イヤホン</option>
+      <option value="case">ケース</option>
+      <option value="lowest">左右のうち低い方</option>
+    </select>
+  </section>
+
+  <!-- 5段階の残量範囲ごとに表示アイコンを設定する。 -->
+  <section>
+    <h3>バッテリーアイコン</h3>
+    <div class="icon-grid">
+      <div class="icon-option" data-setting="icon100">
+        <span>100～80%</span><img alt="">
+        <div class="file-picker">
+          <button type="button">icon選択</button>
+        </div>
+      </div>
+      <div class="icon-option" data-setting="icon80">
+        <span>79～60%</span><img alt="">
+        <div class="file-picker">
+          <button type="button">icon選択</button>
+        </div>
+      </div>
+      <div class="icon-option" data-setting="icon60">
+        <span>59～40%</span><img alt="">
+        <div class="file-picker">
+          <button type="button">icon選択</button>
+        </div>
+      </div>
+      <div class="icon-option" data-setting="icon40">
+        <span>39～20%</span><img alt="">
+        <div class="file-picker">
+          <button type="button">icon選択</button>
+        </div>
+      </div>
+      <div class="icon-option" data-setting="icon20">
+        <span>19～0%</span><img alt="">
+        <div class="file-picker">
+          <button type="button">icon選択</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- キー押下時に任意のコマンドを実行する設定。 -->
+  <section>
+    <label for="command">キー押下時に実行するcmd（任意）</label>
+    <textarea id="command" rows="3" placeholder="例: start https://example.com"></textarea>
+    <p>Windowsのcmd.exeで実行します。shell:startupなどのshell:で始まる場所はExplorerで開きます。空欄の場合は何も実行しません。</p>
+  </section>
+
+  <script src="inspector.js"></script>
+</body>
+</html>
